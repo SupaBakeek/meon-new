@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "634589646767",
+    "project_id": "meon-new",
+    "storage_bucket": "meon-new.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:634589646767:android:e90420373f01c6fe80a95a",
+        "android_client_info": {
+          "package_name": "com.example.meon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBO2KOaSJ3c0hpRiZqC9fRowkMU824qkN4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
